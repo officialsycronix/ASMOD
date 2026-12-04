@@ -7,8 +7,8 @@
 # Example (comment hatake apna package daalo):
 # com.example.app=1   # Example App v1.0
 
-# Live test entry (preview build versionCode = 1)
-com.asmods.preview=2   # AS MODS Preview (test)
+# Preview update OFF -> sirf main dialog
+# com.asmods.preview=2   # AS MODS Preview (test)
 
 # Target test entry (AI Image Generator installed versionCode = 1000)
 com.technosub.unlimitedaiimagen=1001   # AI Image Generator (test)
