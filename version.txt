@@ -10,5 +10,9 @@
 # Preview update OFF -> sirf main dialog
 # com.asmods.preview=2   # AS MODS Preview (test)
 
-# Target test entry (AI Image Generator installed versionCode = 1000)
-com.technosub.unlimitedaiimagen=1001   # AI Image Generator (test)
+# Live apps (APK folder se)
+com.technosub.unlimitedaiimagen=1000   # AI Image Generator v81.0
+com.lemon.lvoverseas=19600200   # CapCut v23.1.0
+com.adobe.lrmobile=711105310   # Lightroom v11.5.31
+com.bigwinepot.nwdn.international=202522668   # Remini v3.7.1369.202522668
+io.yash.meetuby.tv=10102   # YouTube TV v1.1.2
