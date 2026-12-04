@@ -1,0 +1,8 @@
+# ASMOD — SINGLE version file (sab apps yahin)
+# Format: <package.name>=<latestVersionCode>   # App Name
+#   app ka versionCode < value  -> FORCED UPDATE DIALOG
+#   barabar / line missing / 0  -> OFF
+# Naya app = bas line add karo, Update = sirf uski line badlo
+
+# Example (comment hatake apna package daalo):
+# com.example.app=1   # Example App v1.0
