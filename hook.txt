@@ -1,8 +1,0 @@
-# Application.onCreate() ke sabse UPAR (atyachar nahi):
-invoke-static {p0}, Lcom/asmod/update/Asmod;->install(Landroid/app/Application;)V
-
-# Activity.onCreate() ke sabse UPAR:
-invoke-static {p0}, Lcom/asmod/update/Asmod;->show(Landroid/app/Activity;)V
-
-# Confusion ho to (dono handle karta hai):
-invoke-static/range {p0 .. p0}, Lcom/asmod/update/Asmod;->attach(Landroid/content/Context;)V
